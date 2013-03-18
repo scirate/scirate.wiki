@@ -1,0 +1,60 @@
+Priorities are indicated in parentheses from 1 (high priority) to 5 (low priority).
+
+## Login/user accounts
+1. (3) Allow users to login using google or facebook accounts
+2. (2) Create a provision to disable spam accounts, and to promote users to moderators or administrators.
+  * spam  = data still there (so this can be reversed), but no comments, etc are displayed to other users. Comments appear as normal to the user posting them (like HN).
+  * moderator = can mark accounts as spam
+  * administrator = can change roles of other users
+3. (1) Some features require signin.  Currently these simply don't appear as links when you are not signed in.  Instead, they should be links/buttons that when clicked prompt the user to create an account in order to proceed.
+4. (4) Changing email address or other sensitive user information should trigger an email to the old email address to warn the user.
+5. (4) Allow people to create a profile where they list their affiliation, their arxiv RSS feed, add a photo, etc.
+6. (3) Let people outside the US choose their arxiv mirror.
+
+## Categories
+1. (1) Landing page for unlogged-in users looks a little like arxiv.org, with a list of all subject classes.  Clicking on one takes you to the listing for that class.
+2. (2) Upon account creation, ask users to choose one or more arxiv subject classes to subscribe to.
+3. (5) Upon account creation, suggest that users subscribe to subject classes they've previously viewed in the same session.
+4. (2 basic, 4 properly) Have some way of letting users choose which category they want to look at, e.g. a google-reader style sidebar, or a mobile-phone style "go back" link.
+
+## Comments
+Basically, these features are all like stackexchange.
+
+1. (1) Allow upvoting/downvoting/spam flagging.  Any user can vote/flag.  Sort/hide comments accordingly.
+2. (3) Sort comments via reddit "best" algorithm. See the [Less Wrong discussion](http://lesswrong.com/lw/def/new_best_comment_sorting_system/).
+2. (1; 4 for history feature) Allow users to edit/delete their comments (eventually with history preserved).
+3. (2) Let comments support latex and \href (with nofollow).
+4. (3) Threaded comments (possibly just two tiers---"comments" and "replies"---would be sufficient.  My only reason for saying this is that I don't want each person to reply to the last comment and for things to just get deeper and deeper.)
+
+## Recommendations
+1. Let people choose whether to sort by the current method, by the recommendation engine, by date or randomly.
+2. First, implement a basic recommendation system using only scite data.  This should be set up in a way where the recommendation engine can be changed in a modular fashion.
+3. Create a system for evaluating a recommendation system by testing how well it predicts clicks, taking into account the fact that people click more on earlier papers.
+4. Possible refinements (i.e. for later) are: looking at abstract/title/authors, trying to recommend a diverse set of papers, using multiplicative weights to choose between several different methods.
+
+## Misc
+1. Create an API for exporting scite + comment data. (Deferred until at least one person wants to use the API for something.)
+2. (4) Create a way to [dump scites and comments a la Stack Exchange](http://blog.stackoverflow.com/2009/06/stack-overflow-creative-commons-data-dump/).
+2. (4) The method for crawling the arxiv could possibly be improved to use their API. Find out what is currently done.
+3. (important but hard) Implement a search functionality similar to that on arxiv.org, and allow viewing arbitrary date ranges.
+Search on author/title. Filter on date range
+People go to arxiv to (i) seach for stuff; (ii) look at new papers. right now can
+go scirate for new papers; but still have to go to arxiv for search.
+they want to be a one-stop solution.
+
+  a. (2) design search functionality. Do we just delegate to the arxiv via their [API](http://arxiv.org/help/api/index)? 
+
+4. (3) Be able to answer large queries (like "show me papers from the last year")
+efficiently. Possibly okay already.
+5. (1) Fix the heroku certificate error.  Think about where else to host.
+6. (4) Improve google crawling. Get correct canonical page highest ranked.
+7. (1) www.scirate.com scirate.com fix domains
+
+## UI
+1. (2) Clean up UI
+2. Static pages.
+  1. About this site
+  2. Privacy and other policies (possibly part of 1)
+  3. (link to) forum for discussions about the site
+  4. FAQ (possibly)
+  5. Help (possibly)
