@@ -8,7 +8,7 @@ Priorities are indicated in parentheses from 1 (high priority) to 5 (low priorit
   * administrator = can change roles of other users
 3. (1) Some features require signin.  Currently these simply don't appear as links when you are not signed in.  Instead, they should be links/buttons that when clicked prompt the user to create an account in order to proceed.
 4. (4) Changing email address or other sensitive user information should trigger an email to the old email address to warn the user.
-5. (4) Allow people to create a profile where they list their affiliation, their arxiv RSS feed, add a photo, etc.
+5. (4) Allow people to create a profile where they list their affiliation, their arxiv RSS feed (I think this means letting them specify a search string that returns their papers, e.g., "smith_graeme AND NOT smith_graeme_h"; hard to do automatically because of collisions), add a photo, etc.
 6. (3) Let people outside the US choose their arxiv mirror.
 
 ## Categories
