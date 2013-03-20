@@ -42,7 +42,7 @@ People go to arxiv to (i) seach for stuff; (ii) look at new papers. right now ca
 go scirate for new papers; but still have to go to arxiv for search.
 they want to be a one-stop solution.
 
-  a. (2) design search functionality. Do we just delegate to the arxiv via their [API](http://arxiv.org/help/api/index)? 
+  a. (2) design search functionality. Do we just delegate to the arxiv via their [API](http://arxiv.org/help/api/index)? See [[Search spec]].
 
 4. (3) Be able to answer large queries (like "show me papers from the last year")
 efficiently. Possibly okay already.
