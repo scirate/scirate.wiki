@@ -23,8 +23,8 @@ Basically, these features are all like stackexchange.
 1. (1) Allow upvoting/downvoting/spam flagging.  Any user can vote/flag.  Sort/hide comments accordingly.
 2. (3) Sort comments via reddit "best" algorithm. See the [Less Wrong discussion](http://lesswrong.com/lw/def/new_best_comment_sorting_system/).
 2. (1; 4 for history feature) Allow users to edit/delete their comments (eventually with history preserved).
-3. (2) Let comments support latex and \href (with nofollow).
-4. (3) Threaded comments (possibly just two tiers---"comments" and "replies"---would be sufficient.  My only reason for saying this is that I don't want each person to reply to the last comment and for things to just get deeper and deeper.)
+3. (2) Let comments support latex and markdown (with nofollow). Aram: it seems like you'll be vigilant about spam; do you still need nofollow?
+4. (3) Threaded comments (possibly just two tiers---"comments" and "replies"---would be sufficient.  My (Aram's) only reason for saying this is that I don't want each person to reply to the last comment and for things to just get deeper and deeper.)
 
 ## Recommendations
 1. Let people choose whether to sort by the current method, by the recommendation engine, by date or randomly.
@@ -36,19 +36,25 @@ Basically, these features are all like stackexchange.
 1. Create an API for exporting scite + comment data. (Deferred until at least one person wants to use the API for something.)
 2. (4) Create a way to [dump scites and comments a la Stack Exchange](http://blog.stackoverflow.com/2009/06/stack-overflow-creative-commons-data-dump/).
 2. (4) The method for crawling the arxiv could possibly be improved to use their API. Find out what is currently done.
-3. (important but hard) Implement a search functionality similar to that on arxiv.org, and allow viewing arbitrary date ranges.
-Search on author/title. Filter on date range
-People go to arxiv to (i) seach for stuff; (ii) look at new papers. right now can
+3. (2--5) Implement a search functionality similar to that on arxiv.org.
+People go to arxiv to (i) search for stuff; (ii) look at new papers. right now can
 go scirate for new papers; but still have to go to arxiv for search.
 they want to be a one-stop solution.
 
-  a. (2) design search functionality. Do we just delegate to the arxiv via their [API](http://arxiv.org/help/api/index)? See [[Search spec]].
+  a. (Approved by Aram) design search functionality. We'll just delegate to the arxiv via their [API](http://arxiv.org/help/api/index). See [[Search spec]].
+
+  b. (2) implement basic search.
+
+  c. (3) Revisit design after doing survey
+
+  d. (4) Allow sorting (by number of scites should eventually be a choice) and filtering of search results (e.g. by date range)
 
 4. (3) Be able to answer large queries (like "show me papers from the last year")
 efficiently. Possibly okay already.
 5. (1) Fix the heroku certificate error.  Think about where else to host.
 6. (4) Improve google crawling. Get correct canonical page highest ranked.
 7. (1) www.scirate.com scirate.com fix domains
+8. (4) Redo backend to call OAI for the set of today's papers, not each paper individually. 
 
 ## UI
 1. (2) Clean up UI
