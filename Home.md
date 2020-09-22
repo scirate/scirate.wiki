@@ -1,1 +1,1 @@
-[[Future of SciRate - Call For Participation]]
+[[Future of SciRate: Call For Participation!]]
