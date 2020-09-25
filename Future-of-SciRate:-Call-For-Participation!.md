@@ -5,12 +5,12 @@ Thanks for taking an interest in the future of SciRate!
 
 ### Background
 
-SciRate is an open-source "front" for the [arXiv](http://arxiv.org/). What
-this means is it is a place where papers appear, voting occurs via "scites",
-and discussion via comments can take place. It's managed by a lose
-connection of people working in or around quantum computing. It has a
-very small number of maintainers (i.e.  one), a small collection of
-interested parties, and some minimal funding.
+SciRate is an free and [open-source](https://github.com/scirate/scirate)
+"front" for the [arXiv](http://arxiv.org/). What this means is it is a place
+where papers appear, voting occurs via "scites", and discussion via comments
+can take place. It's managed by a lose connection of people working in or
+around quantum computing. It has a very small number of maintainers (i.e.
+one), a small collection of interested parties, and some minimal funding.
 
 The funding serves to basically keep the lights on the server on.
 
