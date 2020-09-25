@@ -52,5 +52,5 @@ If you're keen to get involved in any of these ways, or in some other
 capacity, then please complete [this
 form](https://forms.gle/81uJVbgX6UxYsjPXA) and we'll be in contact!
 
-Applications will closed December 13th, 12pm, 2020 [Anywhere On
+Applications will close December 13th, 12pm, 2020 [Anywhere On
 Earth](https://en.wikipedia.org/wiki/Anywhere_on_Earth).
