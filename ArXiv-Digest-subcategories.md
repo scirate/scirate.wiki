@@ -1,3 +1,0 @@
-I have been maintaining a monthly ArXiv Digest at https://riacs.usra.edu/quantum/nisqc-nl showcasing pre-prints in "applied quantum computing".
-Our newsletter links directly to SciRate links! I would love to help out more directly, since I believe that the scites and comments are very useful functionalities. The vision of our newsletter is to have a database where themes are clearly labeled in subcategories beyond the too generic 'quant-ph' for the QC community to search more effectively the existing literature and stay up to date on some sectors. 
-Davide Venturelli (dventurelli@usra.edu) 
