@@ -1,1 +1,5 @@
 SciRate may be down during this weekend for a (much-needed) upgrade!
+
+After we come back, please keep an eye out for anything not working right, and please file an issue if you see something that needs fixing!
+
+Thanks for your patience.
