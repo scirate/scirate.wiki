@@ -1,4 +1,4 @@
-SciRate may be down during this weekend for a (much-needed) upgrade! There shouldn't be anything visibly different; it's almost all behind the scenes.
+SciRate may be down during this weekend (in GMT+0 time) for a (much-needed) upgrade! There shouldn't be anything visibly different; it's almost all behind the scenes.
 
 After we come back, please keep an eye out for anything not working right, and please file an issue if you see something that needs fixing!
 
