@@ -21,6 +21,7 @@ Steps
 - [x] (optional) Backup old elasticsearch data
 - [x] Uninstall old elasticsearch
 - [ ] Deploy
+- [ ] Run live migrate
 - [ ] Make site live again
 - [ ] Test things
 - [ ] Close PR
