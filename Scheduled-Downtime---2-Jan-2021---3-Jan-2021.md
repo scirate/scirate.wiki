@@ -14,6 +14,7 @@ Steps
 - [x] Backup database
 - [x] Test restored DB locally
 - [x] Locally run the `es:migrate` task, _and time it_ ( 30 minutes )
+- [ ] Check server disk space
 - [ ] Upgrade ruby on the server
 - [ ] Install newer elasticsearch
 - [ ] (optional) Backup old elasticsearch data
