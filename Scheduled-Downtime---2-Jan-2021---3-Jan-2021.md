@@ -26,3 +26,9 @@ Steps
 - [ ] Test things
 - [x] Close PR
 - [ ] Relax
+
+Notes:
+ - I hate rails.
+ - The production environment is quite different to the dev environment, and many things didn't work.
+ - I'm trying to debug the assets at the moment.
+
