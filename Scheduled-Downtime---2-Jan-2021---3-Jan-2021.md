@@ -7,3 +7,16 @@ Thanks for your patience.
 ---
 
 Upgrade beginning (Sat Jun-02 2021)
+
+Steps
+
+- [x] Take site offline
+- [ ] Backup database
+- [ ] Test restored DB locally
+- [ ] Upgrade ruby
+- [ ] Install newer elasticsearch
+- [ ] Uninstall old elasticsearch
+- [ ] Deploy
+- [ ] Make site live again
+- [ ] Test things
+- [ ] Relax
