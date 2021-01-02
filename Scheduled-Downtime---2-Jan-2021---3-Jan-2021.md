@@ -19,4 +19,5 @@ Steps
 - [ ] Deploy
 - [ ] Make site live again
 - [ ] Test things
+- [ ] Close PR
 - [ ] Relax
