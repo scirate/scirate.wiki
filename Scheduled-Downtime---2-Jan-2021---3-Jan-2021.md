@@ -17,7 +17,7 @@ Steps
 - [ ] Check server disk space
 - [ ] Upgrade ruby on the server
 - [ ] Install newer elasticsearch
-- [ ] (optional) Backup old elasticsearch data
+- [x] (optional) Backup old elasticsearch data
 - [ ] Uninstall old elasticsearch
 - [ ] Deploy
 - [ ] Make site live again
