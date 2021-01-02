@@ -13,7 +13,8 @@ Steps
 - [x] Take site offline
 - [ ] Backup database
 - [ ] Test restored DB locally
-- [ ] Upgrade ruby
+- [ ] Locally run the `es:migrate` task, _and time it_
+- [ ] Upgrade ruby on the server
 - [ ] Install newer elasticsearch
 - [ ] (optional) Backup old elasticsearch data
 - [ ] Uninstall old elasticsearch
