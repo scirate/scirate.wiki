@@ -3,3 +3,7 @@ SciRate may be down during this weekend (in GMT+0 time) for a (much-needed) upgr
 After we come back, please keep an eye out for anything not working right, and please file an issue if you see something that needs fixing!
 
 Thanks for your patience.
+
+---
+
+Upgrade beginning (Sat Jun-02 2021)
