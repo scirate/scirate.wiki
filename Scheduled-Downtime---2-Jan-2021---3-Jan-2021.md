@@ -15,6 +15,7 @@ Steps
 - [ ] Test restored DB locally
 - [ ] Upgrade ruby
 - [ ] Install newer elasticsearch
+- [ ] (optional) Backup old elasticsearch data
 - [ ] Uninstall old elasticsearch
 - [ ] Deploy
 - [ ] Make site live again
