@@ -14,9 +14,10 @@ Steps
 - [x] Backup database
 - [x] Test restored DB locally
 - [x] Locally run the `es:migrate` task, _and time it_ ( 30 minutes )
-- [ ] Check server disk space
+- [x] Check server disk space
 - [ ] Upgrade ruby on the server
-- [ ] Install newer elasticsearch
+- [x] Install newer elasticsearch
+- [ ] Install new version of Ubuntu !! (because elasticsearch didn't install)
 - [x] (optional) Backup old elasticsearch data
 - [ ] Uninstall old elasticsearch
 - [ ] Deploy
