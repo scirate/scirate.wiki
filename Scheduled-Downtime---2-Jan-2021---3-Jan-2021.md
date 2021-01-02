@@ -11,7 +11,7 @@ Upgrade beginning (Sat Jun-02 2021)
 Steps
 
 - [x] Take site offline
-- [ ] Backup database
+- [x] Backup database
 - [ ] Test restored DB locally
 - [ ] Locally run the `es:migrate` task, _and time it_
 - [ ] Upgrade ruby on the server
