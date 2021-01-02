@@ -20,9 +20,10 @@ Steps
 - [x] Install new version of Ubuntu !! (because elasticsearch didn't install)
 - [x] (optional) Backup old elasticsearch data
 - [x] Uninstall old elasticsearch
-- [ ] Deploy
-- [ ] Run live migrate
+- [ ] (optional) Upgrade Ubuntu!
+- [x] Deploy
+- [x] Run live migrate
 - [ ] Make site live again
 - [ ] Test things
-- [ ] Close PR
+- [x] Close PR
 - [ ] Relax
