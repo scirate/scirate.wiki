@@ -1,0 +1,1 @@
+- [systemd start script](https://gist.github.com/silky/4ce5fbbabba9293a77fb38a7172ce802) for running scirate as a service.
