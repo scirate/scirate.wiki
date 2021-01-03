@@ -22,7 +22,7 @@ Steps
 - [x] Uninstall old elasticsearch
 - [x] Deploy
 - [x] Run live migrate
-- [ ] Make site live again
+- [x] Make site live again
 - [ ] Test things
 - [x] Close PR
 - [ ] Relax
@@ -30,5 +30,5 @@ Steps
 Notes:
  - I hate rails.
  - The production environment is quite different to the dev environment, and many things didn't work.
- - I'm trying to debug the assets at the moment.
+ - ~I'm trying to debug the assets at the moment.~
 
