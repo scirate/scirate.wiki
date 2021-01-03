@@ -39,4 +39,5 @@ Interesting issues:
  - Rails file loading is a mystery (in order for rake tasks to run I need them in `./lib/tasks`, but this means I have to copy from rb files into `./lib` when someone else said, if I want them to be imported, they need to be in `./app/lib`)
  - `strace rails c` shows that ruby loads files from all gems first, which is a hilarious issue
  - I used `git bisect` and it was kind of fun; @JacksonBates used it to find the FontAwesome issue
+ - SciRate is Haunted
 
