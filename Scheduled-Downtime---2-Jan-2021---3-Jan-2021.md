@@ -25,7 +25,9 @@ Steps
 - [x] Make site live again
 - [x] Test things
 - [x] Close PR
+- [ ] Put up note pointing to github
 - [ ] Relax
+
 
 Notes:
  - I hate rails.
