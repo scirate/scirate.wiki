@@ -23,7 +23,7 @@ Steps
 - [x] Deploy
 - [x] Run live migrate
 - [x] Make site live again
-- [ ] Test things
+- [x] Test things
 - [x] Close PR
 - [ ] Relax
 
@@ -31,4 +31,9 @@ Notes:
  - I hate rails.
  - The production environment is quite different to the dev environment, and many things didn't work.
  - ~I'm trying to debug the assets at the moment.~
+
+Interesting issues:
+ - Font awesome change it's name to Font-Not-Awesome
+ - Rails file loading is a mystery
+ - `strace rails c` shows that ruby loads files from all gems first, which is a hilarious issue
 
